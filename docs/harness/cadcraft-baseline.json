@@ -1,0 +1,3 @@
+{
+  "說明": "CADCraft 的基準版本：每台電腦都裝這一版。由 scripts/cadcraft_smoke.py --set-baseline 寫入，不手改。ws.py status 開工時拿這台的版本和它比。還沒有 version 表示還沒訂基準。"
+}

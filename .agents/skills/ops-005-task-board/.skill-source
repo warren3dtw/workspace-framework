@@ -1,0 +1,13 @@
+{
+  "skill": "ops-005-task-board",
+  "version": "0.2.0",
+  "profile": "",
+  "installed": "2026-12-05",
+  "files": {
+    "CHANGELOG.md": "1f00a97a5e8d1569008bab04e49aad9b5cf48db083ba77409eef392471dcbf1b",
+    "SKILL.md": "6dfbe3bd2964aaf5653072e441652087b8ec343d253650c2f91928cde0395eb5",
+    "scripts/board.py": "a5f608b3329ce3c69fc7fd9f3bfefcc1822e12466d4165b32eebccc4b23cd121",
+    "scripts/test_board.py": "e2861fa1bbbc37c1e155f1bf18e5dae7a4003d5232734da9d5afa7a075b13bfc",
+    "tests.md": "6ffa417ebc070119fe0f45ba9b75e4d6ac5bd178caba937b4552350605f22e55"
+  }
+}

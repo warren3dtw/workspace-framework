@@ -1,0 +1,37 @@
+# 個人和本機設定
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+*.bak
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+build/
+.runtime/
+
+# 知識庫是另一個 repo，用 ws.py kb link 下載到這裡，不進這個 repo 的 git
+knowledge/
+
+# Rhino 的鎖定檔和自動備份
+*.3dmbak
+*.rhl
+
+# 程式專案的依賴和暫存輸出
+node_modules/
+work/*/working/app/*/out/
+work/*/working/app/*/build/
+
+# ===== 案件資料只進一部分 =====
+# work/<專案>/ 分三層：raw/ 輸入、working/ 儲存、output/ 輸出。
+# 腳本（.py）、JSON、CSV 進 git；其他類型（3dm、PDF、圖片、DWG、IFC、Office 檔等）只在本機。
+# 開新專案時 ops-007-new-project 會自動在這底下加一段；手動加就照下面的範例複製、換掉專案代號。
+# 六行的順序不能換（先全部忽略，再放行資料夾和三種檔案）。
+# <專案代號>
+# work/<專案代號>/**
+# !work/<專案代號>/**/
+# !work/<專案代號>/**/*.py
+# !work/<專案代號>/**/*.json
+# !work/<專案代號>/**/*.csv
+# !work/<專案代號>/**/.gitkeep

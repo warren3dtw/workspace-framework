@@ -1,0 +1,13 @@
+{
+  "skill": "ops-007-new-project",
+  "version": "0.2.0",
+  "profile": "",
+  "installed": "2026-12-05",
+  "files": {
+    "CHANGELOG.md": "d1989960b7a88bb630cd8a3c181dd20690c525e82f3c15f1cf411264f4ea53a5",
+    "SKILL.md": "f0b2abb499bece4fbbbc9fed9f973179feebec1d2d603a29e3e6de7fb76b31d1",
+    "scripts/new_project.py": "3850cdd0b7b5795b692c5637d25b9764a87f1adac596bd557e67fdb884a4d043",
+    "scripts/test_new_project.py": "50231328286e3144a5474f0f040fb0b0cdc47106c2576e9af7ff012ee710cc1f",
+    "tests.md": "1bddf41cba944dfde884b064ac073ca4e460a04e1a9ec2a6c7900b085354bae7"
+  }
+}

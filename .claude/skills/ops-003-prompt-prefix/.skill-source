@@ -1,0 +1,15 @@
+{
+  "skill": "ops-003-prompt-prefix",
+  "version": "0.1.0",
+  "profile": "",
+  "installed": "2026-12-05",
+  "files": {
+    "CHANGELOG.md": "13a616392d4d986cc1efd4d1714e981bc001e115df2bf6149e3af3d157ddbd03",
+    "SKILL.md": "54093a77882cd11aa1600d36f94be8d2ff397d7dd907237809b79aaa5e4d243f",
+    "scripts/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/prefix_state.py": "51ad10350b93cd4214f3fd987d4d7d1d73ea3e854d300da3b7f7d406c03124a8",
+    "scripts/snapshot_diff.py": "45d7839738aaf6be77c1d90e315c86581fe41538a2d08c9ecc4bac580638c523",
+    "scripts/test_snapshot_diff.py": "a6a7a446b836208c951fdfd82d378c64875876c6ac7073b770f117b6ee2e1a4c",
+    "tests.md": "d5018a83d66c4ecadfe595075ed5a6970262e21d477e49a508a60c2014ccd31d"
+  }
+}

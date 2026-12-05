@@ -1,0 +1,1028 @@
+{
+ "cadcraftPlotStyleTable": 1,
+ "description": "example: every colour plots black, object lineweight",
+ "kind": "colorDependent",
+ "name": "default.ctb",
+ "styles": [
+  {
+   "name": "Color_1",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_2",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_3",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_4",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_5",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_6",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_7",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_8",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_9",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_10",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_11",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_12",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_13",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_14",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_15",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_16",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_17",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_18",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_19",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_20",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_21",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_22",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_23",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_24",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_25",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_26",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_27",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_28",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_29",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_30",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_31",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_32",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_33",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_34",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_35",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_36",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_37",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_38",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_39",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_40",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_41",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_42",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_43",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_44",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_45",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_46",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_47",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_48",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_49",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_50",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_51",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_52",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_53",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_54",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_55",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_56",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_57",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_58",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_59",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_60",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_61",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_62",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_63",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_64",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_65",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_66",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_67",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_68",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_69",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_70",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_71",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_72",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_73",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_74",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_75",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_76",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_77",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_78",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_79",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_80",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_81",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_82",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_83",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_84",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_85",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_86",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_87",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_88",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_89",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_90",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_91",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_92",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_93",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_94",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_95",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_96",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_97",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_98",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_99",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_100",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_101",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_102",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_103",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_104",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_105",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_106",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_107",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_108",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_109",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_110",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_111",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_112",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_113",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_114",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_115",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_116",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_117",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_118",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_119",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_120",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_121",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_122",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_123",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_124",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_125",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_126",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_127",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_128",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_129",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_130",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_131",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_132",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_133",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_134",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_135",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_136",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_137",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_138",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_139",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_140",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_141",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_142",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_143",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_144",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_145",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_146",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_147",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_148",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_149",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_150",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_151",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_152",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_153",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_154",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_155",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_156",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_157",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_158",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_159",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_160",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_161",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_162",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_163",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_164",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_165",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_166",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_167",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_168",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_169",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_170",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_171",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_172",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_173",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_174",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_175",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_176",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_177",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_178",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_179",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_180",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_181",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_182",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_183",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_184",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_185",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_186",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_187",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_188",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_189",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_190",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_191",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_192",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_193",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_194",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_195",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_196",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_197",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_198",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_199",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_200",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_201",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_202",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_203",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_204",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_205",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_206",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_207",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_208",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_209",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_210",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_211",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_212",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_213",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_214",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_215",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_216",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_217",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_218",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_219",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_220",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_221",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_222",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_223",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_224",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_225",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_226",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_227",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_228",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_229",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_230",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_231",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_232",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_233",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_234",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_235",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_236",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_237",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_238",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_239",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_240",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_241",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_242",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_243",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_244",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_245",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_246",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_247",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_248",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_249",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_250",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_251",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_252",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_253",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_254",
+   "color": "#000000"
+  },
+  {
+   "name": "Color_255",
+   "color": "#000000"
+  }
+ ]
+}

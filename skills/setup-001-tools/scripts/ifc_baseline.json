@@ -1,0 +1,11 @@
+{
+ "說明": "實測可用的版本。換版本：裝好後跑 ifc_env.py，試跑通過、專案的讀回檢查也通過，才改這裡並在 CHANGELOG 記一筆。",
+ "versions": {
+  "python": "3.14.6",
+  "ifcopenshell": "0.9.0.post1",
+  "numpy": "2.5.1",
+  "openpyxl": "3.1.5",
+  "rhino": "8.37.26307.15001"
+ },
+ "pip_install": "ifcopenshell==0.9.0.post1 numpy==2.5.1 openpyxl==3.1.5"
+}

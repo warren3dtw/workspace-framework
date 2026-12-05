@@ -1,0 +1,17 @@
+{
+  "skill": "setup-001-tools",
+  "version": "1.0.2",
+  "profile": "",
+  "installed": "2026-12-05",
+  "files": {
+    "CHANGELOG.md": "6900e75792e8fe4e48891f0b586633f47a1ac30e6100f6acce3bf370ca0ff390",
+    "SKILL.md": "7a5d57ae1f2d86b3e9e1ba6175fba699f7bfbcaa2045fe9f800ae1cc00e52515",
+    "scripts/configure-tools.ps1": "4072e1dbeba0bdbe4c0b5a4dc9b2e68f06258788dc1d78fcb3e160d39d32cf84",
+    "scripts/ifc_baseline.json": "41e940716ff1265be049c384a7fbae5ee01eb91be2568a0f21e7f570ed573b75",
+    "scripts/ifc_env.py": "1aae2f529f0cf4fb2dd086c6ef9031402168b363b4e1e305dae6df68294e4962",
+    "scripts/setup_check.py": "40bde42bf76fcf37b3d7032889eeb5b2d34327f29aed61c5e3d502fab3f17ce7",
+    "scripts/test_ifc_env.py": "6ca2c7899c32b998883faed568d1ba0c0463b05d27e994b3a9b47a9bbe03027e",
+    "scripts/test_setup_check.py": "5ae815439eab365cd50a45246e25b6eb6a45e887f18331b0387403704bd7976b",
+    "tests.md": "bd3bcac3ed83064b7a5c13d75dacd84255a0629f1f4db05518abf36e92bcf722"
+  }
+}

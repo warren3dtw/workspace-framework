@@ -1,0 +1,4 @@
+{
+  "說明": "只有這裡列出的 Rhino 對話框會被 rhino_dialogs.py 自動關掉。title 要完全相同，text_contains 的每一段都要出現在視窗文字裡。action 是 {\"button\": \"按鈕文字\"} 或 {\"close\": true}（等於按右上角的 X）。只加『關掉不會遺失資料、不會改變文件』的視窗；存檔確認、覆寫確認、錯誤訊息不加。新增一條要經使用者同意，並在技能的 CHANGELOG 記一筆。 框架預設是空的。範例：{\"id\": \"plugin-license-notice\", \"title\": \"<視窗標題>\", \"text_contains\": [\"<視窗裡的一段字>\"], \"action\": {\"button\": \"取消\"}, \"reason\": \"<為什麼可以關>\", \"added\": \"<日期>\", \"approved_by\": \"使用者\"}",
+  "rules": []
+}

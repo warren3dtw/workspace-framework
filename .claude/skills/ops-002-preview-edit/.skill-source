@@ -1,0 +1,14 @@
+{
+  "skill": "ops-002-preview-edit",
+  "version": "0.1.1",
+  "profile": "",
+  "installed": "2026-12-05",
+  "files": {
+    "CHANGELOG.md": "4cf4e71062e12fb2489d96a4086993c2ead206e2540cfc35d93f053ccee3801c",
+    "SKILL.md": "03086b7c76b5c77baf508c3ab347c0cdf8781d2dffd325c659f94be77655f11e",
+    "scripts/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/preview_cmd.py": "dc22b5cb0d5907f5555cc500e65e494a420779a261d85deb2f2d63c5fc78f709",
+    "scripts/preview_lib.py": "ca4e0b9f9de2446bb3e12b1caa9493cebfcc09d1a4f79a60bf3e604bec9e36f1",
+    "tests.md": "5a9aa82992b228715d811a7d0b766bb4bbd6ba5861c508df4f755aaef3f81f87"
+  }
+}

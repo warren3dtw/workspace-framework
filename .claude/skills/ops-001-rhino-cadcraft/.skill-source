@@ -1,0 +1,29 @@
+{
+  "skill": "ops-001-rhino-cadcraft",
+  "version": "0.11.1",
+  "profile": "",
+  "installed": "2026-12-05",
+  "files": {
+    "CHANGELOG.md": "560ecebadd21b83054020a0e8a6f9da558471afd0775ac2fcdbd1bbe79a1df1d",
+    "SKILL.md": "84e657ab10e38099f32d7bb8a7c510b84315c137557e97cfbb14bf14f9e78584",
+    "references/tool-behaviors.md": "865b59ccfa195d663a2cf35065fc5bd1390ae1dd7ab84fa57695f9578e346349",
+    "scripts/cadcraft_sheet.py": "a3cb8ed889406eec4b7323f757e04a5fb85681a4dd87130f62ec4065c5599c9e",
+    "scripts/cadcraft_tool.py": "01d5b21b75bf8355aaccd0321edba1ee62e1eaf62d7738b0930f7e410ca502f5",
+    "scripts/pdf_check.py": "b2a3fe2df03a54d6e31bd665123873a57f395ea9383a884445e912468031fa5d",
+    "scripts/rhino_common.py": "56959c0fddfe2ce66c5efa9c5803d8247fbe98b917157ce9363f6086a10aac92",
+    "scripts/rhino_dialog_whitelist.json": "f7f67e8421a22c70c2c79bebbb311fa2397da00d163e2be94d52721a236c5ec0",
+    "scripts/rhino_dialogs.py": "3969401a47151f69d76ad1299d10cbf16468276f129a3c7c3edda1d9f6d7b81c",
+    "scripts/rhino_draw_lib.py": "df32d5b5aa00c2c1d0115fb1a249533a9512619ba56057bb44eef95e9c1fddb1",
+    "scripts/rhino_preflight.py": "f9e2d2e238bd5d2a9416a0fecb1ebe13ea91f7268dd5f57f41b8b0c194ecfc12",
+    "scripts/rhino_run.py": "239f53682499e4406284e5f7d68fbc66b4d068e144aaa40624fa05f6220ec4cb",
+    "scripts/rhino_slot.py": "c8058a4ccf38189a98b4c4abd8678f67b3a69bcb91aa1a67f07b0acfbc699758",
+    "scripts/rhino_slot_lease.py": "d46cd57f2b4f2f2ad3197233c55f5558db695af5963f6f2afd492215eef11422",
+    "scripts/rhino_task_template.py": "8a7a0f239a1bd19ff09d70947b67e820c15ea57c3a0ff3e24aa86947a15134c9",
+    "scripts/test_cadcraft_sheet.py": "be287466b4abcf6df0ca06f1558da08e9c224eb0c9838326e03a72ad8435f8c3",
+    "scripts/test_cadcraft_tool.py": "efeec4b18af005d2f6758aafe3a3200e48131db7811ad9fdf3580c599f7541e3",
+    "scripts/test_pdf_check.py": "62c3f662625cdbaa399e55eb19f9d6541808ef01baaba68e0f5b994d07246157",
+    "scripts/test_rhino_dialogs.py": "34c9bf61596b96ef3cfef5a2911b0c7984426702b5a3b8c482046200f62e7ff3",
+    "scripts/test_rhino_slot_lease.py": "e32045f2244155e39726c9a96a58f73c961ca53c9d558d399309eabcf56c5f8b",
+    "tests.md": "41913bd5d92e8b75f526fcb2714eff944e01526c6222c37cee69f55c92af9260"
+  }
+}
